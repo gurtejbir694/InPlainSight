@@ -1,10 +1,11 @@
 package models
 
 type AnalysisResult struct {
-	FileName string            `json:"file_name"`
-	FileType string            `json:"file_type"`
-	Metadata map[string]string `json:"metadata"`
-	Findings []Finding         `json:"findings"`
+	FileName    string            `json:"file_name"`
+	FileType    string            `json:"file_type"`
+	Metadata    map[string]string `json:"metadata"`
+	Findings    []Finding         `json:"findings"`
+	Spectrogram string            `json:"spectrogram,omitempty"`
 }
 
 type Finding struct {
